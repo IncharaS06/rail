@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Railways E-Procurement System - Elastic Rail Clip Details</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #fdf7f2, #f7e9de);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            animation: gradientBG 20s ease infinite;
+            background-size: 400% 400%;
+        }
+
+        @keyframes gradientBG {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        /* Preloader */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #fdf7f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10;
+            flex-direction: column;
+        }
+
+        #preloader img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        /* Main content */
+        #mainContent {
+            display: none;
+            width: 100%;
+        }
+
+        header {
+            background: rgba(224, 122, 0, 0.9);
+            padding: 15px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: 0.8s ease;
+        }
+
+        header img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #fff6ed;
+            padding: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+        }
+
+        header img:hover {
+            transform: scale(1.1);
+        }
+
+        .container {
+            max-width: 950px;
+            width: 90%;
+            margin: 25px auto;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 25px 20px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            opacity: 0;
+            transform: translateY(20px);
+            transition: 0.8s ease;
+        }
+
+        h2 {
+            text-align: center;
+            color: #5a3d2b;
+            margin-bottom: 25px;
+            font-size: 26px;
+            letter-spacing: 1px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        th {
+            background: linear-gradient(135deg, #e07a00, #f5a623);
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background: #fdf2e6;
+        }
+
+        tr:hover {
+            background: #ffe6c2;
+            transition: 0.3s;
+        }
+
+        @media (max-width: 768px) {
+            header img {
+                width: 50px;
+                height: 50px;
+            }
+
+            .container {
+                padding: 20px 15px;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            th,
+            td {
+                font-size: 13px;
+                padding: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            header img {
+                width: 45px;
+                height: 45px;
+                padding: 8px;
+            }
+
+            .container {
+                padding: 15px 10px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            th,
+            td {
+                font-size: 12px;
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <img src="vimarsha.jpg" alt="Vimarsha Logo">
+    </div>
+
+    <!-- Main Content -->
+    <div id="mainContent">
+        <header id="header">
+            <img src="vimarsha.jpg" alt="Vimarsha Logo">
+            <img src="emblem.jpeg" alt="Emblem of India">
+            <img src="railway.png" alt="Indian Railways Logo">
+            <img src="download.png" alt="G20 Logo">
+        </header>
+
+        <div class="container" id="container">
+            <h2>Elastic Rail Clip - Details</h2>
+            <table>
+                <tr>
+                    <th>Manufacturer/Plant ID</th>
+                    <td>PLANT-12345</td>
+                </tr>
+                <tr>
+                    <th>Purchase Order (PO) Number</th>
+                    <td>PO-789654</td>
+                </tr>
+                <tr>
+                    <th>Material Specification</th>
+                    <td>Steel Grade IRS-T-12</td>
+                </tr>
+                <tr>
+                    <th>Batch Number</th>
+                    <td>CLIP-BATCH-007</td>
+                </tr>
+                <tr>
+                    <th>Design/Drawing Number</th>
+                    <td>DRG-T265</td>
+                </tr>
+                <tr>
+                    <th>Fittings Type</th>
+                    <td>T-265 Clip</td>
+                </tr>
+                <tr>
+                    <th>Gauge</th>
+                    <td>Broad Gauge</td>
+                </tr>
+                <tr>
+                    <th>Weight/Dimensions</th>
+                    <td>320g / Standard</td>
+                </tr>
+                <tr>
+                    <th>Date of Manufacture</th>
+                    <td>05-Aug-2025</td>
+                </tr>
+                <tr>
+                    <th>Installation Location</th>
+                    <td>Mysuru Division, KM 145/2</td>
+                </tr>
+                <tr>
+                    <th>Installation Date</th>
+                    <td>15-Sep-2025</td>
+                </tr>
+                <tr>
+                    <th>Expected Service Life</th>
+                    <td>15 Years</td>
+                </tr>
+                <tr>
+                    <th>Failure/Removal Date</th>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <th>Depot/Storage Location</th>
+                    <td>Mysuru Depot</td>
+                </tr>
+                <tr>
+                    <th>Dispatch Date</th>
+                    <td>10-Aug-2025</td>
+                </tr>
+                <tr>
+                    <th>Quantity</th>
+                    <td>500</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        const preloader = document.getElementById("preloader");
+        const mainContent = document.getElementById("mainContent");
+        const header = document.getElementById("header");
+        const container = document.getElementById("container");
+
+        window.addEventListener("load", () => {
+            setTimeout(() => {
+                preloader.style.opacity = "0";
+                setTimeout(() => {
+                    preloader.style.display = "none";
+                    mainContent.style.display = "block";
+                    setTimeout(() => {
+                        header.style.opacity = "1";
+                        header.style.transform = "translateY(0)";
+                        container.style.opacity = "1";
+                        container.style.transform = "translateY(0)";
+                    }, 200);
+                }, 600);
+            }, 3000); // Preloader visible for 3 seconds
+        });
+    </script>
+</body>
+
+</html>
